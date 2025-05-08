@@ -1,4 +1,5 @@
-https://docs.jupyter.org/en/latest/
+source: https://docs.jupyter.org/en/latest/
+local copy: https://github.com/TraineeEJ/jupyter/blob/master/docs/source/index.md
 
 <html>
 <body>
